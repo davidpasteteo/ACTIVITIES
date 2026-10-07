@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Grades{
+public class LabAssign1Grades{
     public static void main(String[] args){
 
         String choice;
