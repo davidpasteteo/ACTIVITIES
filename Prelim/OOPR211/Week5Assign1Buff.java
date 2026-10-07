@@ -1,6 +1,6 @@
 import java.io.*;
 
-public class Buff {
+public class Week5Assign1Buff {
     public static void main(String args [])throws IOException{
        BufferedReader input = new BufferedReader(new InputStreamReader(System.in));
 
