@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class NumberToWord {
+public class Week8Assign2 {
     public static void main(String[] args){
         int number;
         String choice;
