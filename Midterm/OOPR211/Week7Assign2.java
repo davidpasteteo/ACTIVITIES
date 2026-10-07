@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class VowelConsonants{
+public class Week7Assign2 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
