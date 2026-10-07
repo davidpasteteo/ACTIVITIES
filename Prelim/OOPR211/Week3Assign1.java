@@ -1,4 +1,4 @@
-public class OLFUVMV {
+public class Week3Assign1 {
     public static void main(String[] args) {
         System.out.println("---VISION---");
         System.out.println("A premier inclusive university of choice aspiring to improve man as man by developing individuals through a legacy of excellent education and compassionate value formation.");
