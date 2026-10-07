@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class Arithmetic {
+public class LabAssign1Arithmetic {
     public static void main(String[] args){
         int choice;
         float num1, num2;
