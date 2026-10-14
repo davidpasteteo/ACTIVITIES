@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Week8Assign1 {
+public class Week9Assign1 {
     public static void main(String[] args){
         Scanner input = new Scanner(System.in);
         String name;
