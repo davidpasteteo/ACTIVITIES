@@ -53,7 +53,7 @@ class Student {
     }
 }
 
-public class MidtermAct1 {
+public class OOPR_MidtermLabAcitvity1 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         char choice;
