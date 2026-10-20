@@ -2,936 +2,1367 @@ import java.util.Scanner;
 
 public class JavaPracticePrograms {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        System.out.println("ACTIVITY #1");
+        OddNumber.main(args);
+        System.out.println("\n");
 
-        int rows;
-        int inputNum;
-        int arrSize;
-        int searchVal;
+        System.out.println("ACTIVITY #2");
+        SumOfOddNum.main(args);
+        System.out.println("\n");
 
-        do {
-            System.out.print("Enter the pattern size (1 or more): ");
-            rows = sc.nextInt();
-        } while (rows < 1);
+        System.out.println("ACTIVITY #3");
+        TotalNumOfOddNum.main(args);
+        System.out.println("\n");
 
-        do {
-            System.out.print("Enter a number from 1 to 3999: ");
-            inputNum = sc.nextInt();
-        } while (inputNum < 1 || inputNum > 3999);
+        System.out.println("ACTIVITY #4");
+        SumOfNum.main(args);
+        System.out.println("\n");
 
-        do {
-            System.out.print("How many elements does the array have? ");
-            arrSize = sc.nextInt();
-        } while (arrSize < 1);
+        System.out.println("ACTIVITY #5");
+        DigitsSum.main(args);
+        System.out.println("\n");
 
-        int[] arr = new int[arrSize];
-        System.out.println("Enter " + arrSize + " integers:");
-        for (int i = 0; i < arrSize; i++) {
-            arr[i] = sc.nextInt();
-        }
+        System.out.println("ACTIVITY #6");
+        ElectricBill.main(args);
+        System.out.println("\n");
 
-        System.out.print("Enter the value to search for: ");
-        searchVal = sc.nextInt();
-        sc.close();
+        System.out.println("ACTIVITY #7");
+        ArmstrongNumber.main(args);
+        System.out.println("\n");
 
-        int[] sorted = new int[arrSize];
-        for (int i = 0; i < arrSize; i++) {
-            sorted[i] = arr[i];
-        }
-        for (int i = 0; i < arrSize - 1; i++) {
-            for (int j = i + 1; j < arrSize; j++) {
-                if (sorted[i] > sorted[j]) {
-                    int temp = sorted[i];
-                    sorted[i] = sorted[j];
-                    sorted[j] = temp;
-                }
+        System.out.println("ACTIVITY #8");
+        ArmstrongNumbers.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #9");
+        NumberToWords.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #10");
+        PalindromeNumberCheck.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #11");
+        PalindromeUptoN.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #12");
+        PrimeNumberUptoN.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #13");
+        PyramidPattern1.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #14");
+        PyramidPattern2.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #15");
+        DifferentPatternPrograms1.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #16");
+        FloydsTriangle.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #17");
+        PatternNumberSequence.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #18");
+        PatternNuberPyramidPrevRev.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #19");
+        PatternNumberPyramidUptoN.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #20");
+        PatternNumberPyramid.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #21");
+        PatternNumberPyramidArrow.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #22");
+        PatternNumberPyramidRev.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #23");
+        Star1.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #24");
+        Star3.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #25");
+        Star10.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #26");
+        LargestNumber.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #27");
+        SecondLargest.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #28");
+        LargestSmallest.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #29");
+        LargestAndSecondLargest.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #30");
+        LargestNumberIndex.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #31");
+        SmallestNumberIndex.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #32");
+        RemoveDuplicateElements.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #33");
+        OddEvenArray.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #34");
+        MatrixAddition.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #35");
+        NullMatrix.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #36");
+        DiagonalMatrix.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #37");
+        LinearSearch.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #38");
+        BinarySearch.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #39");
+        FindHCFAndLCM.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #40");
+        Cube.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #41");
+        ReverseNum.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #42");
+        IntegertoRoman.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #43");
+        WordCount.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #44");
+        CountWords.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #45");
+        RemoveDuplicate.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #46");
+        FindTtalCountWords.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #47");
+        PalindromeChecking.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #48");
+        RemoveAllVovels.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #49");
+        StringCapital.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #50");
+        CommaSeparated.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #51");
+        AsciiToCharacter.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #52");
+        VowelswithStar.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #53");
+        LetterPositionCount.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #54");
+        ReverseWord.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #55");
+        StringReverse.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #56");
+        ExArrayDifference.main(args);
+        System.out.println("\n");
+
+        System.out.println("ACTIVITY #57");
+        NoOfOccurenceOfCharacters.main(args);
+        System.out.println("\n");
+
+        System.out.println("ALL 57 ACTIVITIES FINISHED");
+    }
+}
+
+class OddNumber {
+    public static void main(String args[]) {
+        System.out.println("The Odd Numbers are:");
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 != 0) {
+                System.out.print(i + " ");
             }
         }
+    }
+}
 
-        System.out.println("\n----------------- OUTPUT -----------------");
-
-        // Odd numbers between 1 - 100: display, sum, and count
-        {
-            System.out.println("\n=== Odd numbers between 1 and 100 ===");
-            int sum = 0, count = 0;
-            for (int i = 1; i <= 100; i++) {
-                if (i % 2 != 0) {
-                    System.out.print(i + " ");
-                    sum += i;
-                    count++;
-                }
-            }
-            System.out.println();
-            System.out.println("Sum of the odd numbers: " + sum);
-            System.out.println("Count of the odd numbers: " + count);
-        }
-
-        // Sum of the first n numbers
-        {
-            System.out.println("\n=== Sum of the first " + rows + " numbers ===");
-            int sum = 0;
-            for (int i = 1; i <= rows; i++) {
+class SumOfOddNum {
+    public static void main(String args[]) {
+        int sum = 0;
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 != 0) {
                 sum = sum + i;
             }
-            System.out.println("The sum of " + rows + " numbers is: " + sum);
         }
+        System.out.println("The Sum Of 100 Odd Numbers are:" + sum);
+    }
+}
 
-        // Sum of the digits of a number
-        {
-            System.out.println("\n=== Sum of the digits ===");
-            int number = 251025, temp = number, rem, sum = 0;
-            while (temp > 0) {
-                rem = temp % 10;
-                sum = sum + rem;
-                temp = temp / 10;
+class TotalNumOfOddNum {
+    public static void main(String args[]) {
+        int count = 0;
+        for (int i = 1; i <= 100; i++) {
+            if (i % 2 != 0) {
+                count++;
             }
-            System.out.println("Sum of digits of " + number + " is " + sum);
         }
+        System.out.println("The Count Of Odd Numbers are:" + count);
+    }
+}
 
-        // Electricity bill
-        {
-            System.out.println("\n=== Electricity bill ===");
-            int units = 123;
-            int bill;
-            if (units > 300) {
-                bill = units * 8;
-            } else if (units >= 200) {
-                bill = units * 6;
-            } else if (units > 100) {
+class SumOfNum {
+    public static void main(String args[]) {
+        int sum = 0;
+        int n = 10;
+        for (int i = 1; i <= n; i++) {
+            sum = sum + i;
+        }
+        System.out.println("The Sum Of " + n + " Numbers are:" + sum);
+    }
+}
+
+class DigitsSum {
+    public static void main(String[] args) {
+        int num = 251025, rem = 0, sum = 0, temp;
+        temp = num;
+        while (num > 0) {
+            rem = num % 10;
+            sum = sum + rem;
+            num = num / 10;
+        }
+        System.out.print("Sum of Digits of " + temp + " is " + sum);
+    }
+}
+
+class ElectricBill {
+    public static void main(String args[]) {
+        int units = 123;
+        int bill = 0;
+
+        if (units > 100) {
+            if (units >= 200) {
+                if (units > 300) {
+                    bill = units * 8;
+                } else
+                    bill = units * 6;
+            } else
                 bill = units * 5;
-            } else {
-                bill = 0;
-            }
-            System.out.println("CHENNAI ELECTRICITY LTD, CHENNAI");
-            System.out.println("Units Consumed : " + units);
-            System.out.println("Total Bill : " + bill);
         }
 
-        // Armstrong number
-        {
-            System.out.println("\n=== Armstrong number ===");
-            int number = 153, temp = number, digits = 0, sum = 0;
-            while (temp > 0) {          // count the digits
-                digits++;
-                temp = temp / 10;
-            }
-            temp = number;
-            while (temp > 0) {          // add each digit raised to the number of digits
-                int rem = temp % 10;
-                int power = 1;
-                for (int k = 0; k < digits; k++) {
-                    power = power * rem;
-                }
-                sum = sum + power;
-                temp = temp / 10;
-            }
-            if (number == sum) {
-                System.out.println("Given number is an Armstrong number: " + number);
-            } else {
-                System.out.println("Given number is not an Armstrong number: " + number);
-            }
-        }
+        System.out.println("CHENNAI ELECTRICITY LTD, CHENNAI");
+        System.out.println("Units Consumed : " + units);
+        System.out.println("Total Bill : " + bill);
+    }
+}
 
-        // Armstrong numbers between 1 and 1000
-        {
-            System.out.println("\n=== Armstrong numbers from 1 to 1000 ===");
-            for (int i = 1; i <= 1000; i++) {
-                int temp = i, digits = 0, sum = 0;
-                while (temp > 0) {
-                    digits++;
-                    temp = temp / 10;
-                }
-                temp = i;
-                while (temp > 0) {
-                    int rem = temp % 10;
-                    int power = 1;
-                    for (int k = 0; k < digits; k++) {
-                        power = power * rem;
-                    }
-                    sum = sum + power;
-                    temp = temp / 10;
-                }
-                if (sum == i) {
-                    System.out.print(i + " ");
-                }
-            }
-            System.out.println();
-        }
+class ArmstrongNumber {
+    public static void main(String args[]) {
+        int n, arg, sum = 0, r;
 
-        // Print the given number in words
-        {
-            System.out.println("\n=== Number in words ===");
-            String[] ones = { "", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight",
-                    "Nine", "Ten", "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen",
-                    "Sixteen", "Seventeen", "Eighteen", "Nineteen" };
-            String[] tens = { "", "", "Twenty", "Thirty", "Forty", "Fifty", "Sixty", "Seventy",
-                    "Eighty", "Ninety" };
-            String words = "";
-            int temp = inputNum;
-            if (temp >= 1000) {
-                words = words + ones[temp / 1000] + " Thousand ";
-                temp = temp % 1000;
-            }
-            if (temp >= 100) {
-                words = words + ones[temp / 100] + " Hundred ";
-                temp = temp % 100;
-            }
-            if (temp >= 20) {
-                words = words + tens[temp / 10] + " ";
-                temp = temp % 10;
-            }
-            if (temp > 0) {
-                words = words + ones[temp];
-            }
-            System.out.println(inputNum + " ---> " + words.trim());
-        }
-
-        // Integer to Roman numerals
-        {
-            System.out.println("\n=== Integer to Roman numeral ===");
-            int[] values = { 1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1 };
-            String[] symbols = { "M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I" };
-            int remaining = inputNum;
-            String roman = "";
-            for (int i = 0; i < values.length; i++) {
-                while (remaining >= values[i]) {
-                    roman = roman + symbols[i];
-                    remaining = remaining - values[i];
-                }
-            }
-            System.out.println(inputNum + " ---> " + roman);
-        }
-
-        // Palindrome number
-        {
-            System.out.println("\n=== Palindrome number check ===");
-            int n = 121, pal = n, r, rev = 0;
+        n = 153;
+        arg = n;
+        for (int i = 1; i < n; i++) {
             while (n > 0) {
                 r = n % 10;
-                rev = rev * 10 + r;
+                sum = sum + (r * r * r);
                 n = n / 10;
             }
-            if (rev == pal) {
-                System.out.println("The given number " + pal + " is a palindrome");
-            } else {
-                System.out.println("The given number " + pal + " is not a palindrome");
-            }
         }
-
-        // Palindrome numbers up to N
-        {
-            System.out.println("\n=== Palindrome numbers from 1 to 50 ===");
-            int limit = 50;
-            for (int i = 1; i <= limit; i++) {
-                int n = i, b, rev = 0;
-                while (n > 0) {
-                    b = n % 10;
-                    rev = rev * 10 + b;
-                    n = n / 10;
-                }
-                if (rev == i) {
-                    System.out.print(i + " ");
-                }
-            }
-            System.out.println();
+        if (arg == sum) {
+            System.out.println("Given number is armstrong number: " + arg);
+        } else {
+            System.out.println("Given number is not armstrong number: " + arg);
         }
+    }
+}
 
-        // Prime numbers from 1 to 100, with their sum and average
-        {
-            System.out.println("\n=== Prime numbers from 1 to 100 ===");
-            int sum = 0, count = 0;
-            for (int i = 1; i <= 100; i++) {
-                int counter = 0;
-                for (int num = i; num >= 1; num--) {
-                    if (i % num == 0) {
-                        counter++;
-                    }
-                }
-                if (counter == 2) {
-                    System.out.print(i + " ");
-                    sum = sum + i;
-                    count++;
-                }
-            }
-            System.out.println();
-            System.out.println("Sum of the prime numbers: " + sum);
-            System.out.println("Average of the prime numbers: " + (double) sum / count);
-        }
-
-        // HCF and LCM
-        {
-            System.out.println("\n=== HCF and LCM ===");
-            int x = 6, y = 10, a = x, b = y, t;
-            while (b != 0) {
-                t = b;
-                b = a % b;
-                a = t;
-            }
-            int hcf = a;
-            int lcm = (x * y) / hcf;
-            System.out.println("HCF and LCM of " + x + " and " + y + " is:");
-            System.out.println("HCF = " + hcf);
-            System.out.println("LCM = " + lcm);
-        }
-
-        // Volume of a cube
-        {
-            System.out.println("\n=== Volume of a cube ===");
-            int side = 5;
-            float volume = side * side * side;
-            System.out.println("Volume of cube: " + volume);
-        }
-
-        // Reverse of a given number
-        {
-            System.out.println("\n=== Reverse of a number ===");
-            int num = 1234, no = num, rev = 0;
+class ArmstrongNumbers {
+    public static void main(String[] args) {
+        int num, rem, limit = 1000, sum = 0;
+        System.out.print("Armstrong numbers from 1 to N:");
+        for (int i = 1; i <= limit; i++) {
+            num = i;
             while (num > 0) {
-                int rem = num % 10;
-                rev = rem + (rev * 10);
+                rem = num % 10;
+                sum = sum + (rem * rem * rem);
                 num = num / 10;
             }
-            System.out.println("Number = " + no);
-            System.out.println("Reverse = " + rev);
-        }
-
-        // ============================================================
-        //  PATTERNS (all use the pattern size entered at the start)
-        // ============================================================
-
-        // Right triangle of stars
-        {
-            System.out.println("\n=== Star pattern 1: right triangle ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print("* ");
-                }
-                System.out.println();
+            if (sum == i) {
+                System.out.print(i + " ");
             }
+            sum = 0;
         }
+    }
+}
 
-        // Centered star pyramid
-        {
-            System.out.println("\n=== Star pattern 2: centered pyramid ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int s = 1; s <= (rows - i) * 2; s++) {
-                    System.out.print(" ");
-                }
-                for (int j = 1; j <= i; j++) {
-                    System.out.print("* ");
-                }
-                System.out.println();
-            }
+class NumberToWords {
+    public void pw(int n, String ch) {
+        String one[] = { " ", " One", " Two", " Three", " Four", " Five", " Six", " Seven", " Eight", " Nine", " Ten",
+                " Eleven", " Twelve", " Thirteen", " Fourteen", " Fifteen", " Sixteen", " Seventeen", " Eighteen",
+                " Nineteen" };
+
+        String ten[] = { " ", " ", " Twenty", " Thirty", " Forty", " Fifty", " Sixty", " Seventy", " Eighty",
+                " Ninety" };
+
+        if (n > 19) {
+            System.out.print(ten[n / 10] + " " + one[n % 10]);
+        } else {
+            System.out.print(one[n]);
         }
+        if (n > 0)
+            System.out.print(ch);
+    }
 
-        // Different pattern 1 (stars with a gap in the middle)
-        {
-            System.out.println("\n=== Star pattern 3: split triangles ===");
-            for (int i = rows; i >= 1; i--) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print("*");
-                }
-                if (i != rows) {
-                    for (int k = 1; k <= 2 * (rows - i) - 1; k++) {
-                        System.out.print(" ");
-                    }
-                }
-                int rightStars = (i == rows) ? i - 1 : i;
-                for (int l = 1; l <= rightStars; l++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print("*");
-                }
-                if (i != rows) {
-                    for (int k = 1; k <= 2 * (rows - i) - 1; k++) {
-                        System.out.print(" ");
-                    }
-                }
-                int rightStars = (i == rows) ? i - 1 : i;
-                for (int l = 1; l <= rightStars; l++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
+    public static void main(String[] args) {
+        int n = 28;
+        System.out.print(n);
+        if (n <= 0) {
+            System.out.println("Enter numbers greater than 0");
+        } else {
+            NumberToWords a = new NumberToWords();
+            a.pw((n / 1000000000), " Hundred");
+            a.pw((n / 10000000) % 100, " crore");
+            a.pw(((n / 100000) % 100), " lakh");
+            a.pw(((n / 1000) % 100), " thousand");
+            a.pw(((n / 100) % 10), " hundred");
+            a.pw((n % 100), " ");
         }
+    }
+}
 
-        // Floyd's triangle
-        {
-            System.out.println("\n=== Floyd's triangle ===");
-            int count = 1;
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(count + " ");
-                    count++;
-                }
-                System.out.println();
-            }
+class PalindromeNumberCheck {
+    public static void main(String[] args) {
+        int n = 121, pal, r, rev = 0;
+        pal = n;
+        while (n > 0) {
+            r = n % 10;
+            rev = rev * 10 + r;
+            n = n / 10;
         }
-
-        // Numbers in a sequence
-        {
-            System.out.println("\n=== Number sequence ===");
-            int a = 3, b = 4;
-            for (int i = 1; i <= rows; i++) {
-                int c = a + b;
-                System.out.println(a + " " + b + " " + c);
-                a = c;
-                b = b + 1;
-            }
+        if (rev == pal) {
+            System.out.println(" The given no is palindrome " + rev);
+        } else {
+            System.out.println("The given no is not palindrome " + rev);
         }
+    }
+}
 
-        // Number pyramid: 1, 121, 12321, ...
-        {
-            System.out.println("\n=== Number pattern: 1, 121, 12321 ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(j);
+class PalindromeUptoN {
+    public static void main(String[] args) {
+        int n, b, rev = 0;
+        int limit = 50;
+        System.out.print("Palindrome numbers from 1 to N:");
+        for (int i = 1; i <= limit; i++) {
+            n = i;
+            while (n > 0) {
+                b = n % 10;
+                rev = rev * 10 + b;
+                n = n / 10;
+            }
+            if (rev == i) {
+                System.out.print(i + " ");
+            }
+            rev = 0;
+        }
+    }
+}
+
+class PrimeNumberUptoN {
+    public static void main(String[] args) {
+        int num = 0, i = 0;
+        System.out.println("Prime numbers from 1 to 100 are :");
+        for (i = 1; i <= 100; i++) {
+            int counter = 0;
+            for (num = i; num >= 1; num--) {
+                if (i % num == 0) {
+                    counter = counter + 1;
                 }
-                for (int j = i - 1; j >= 1; j--) {
-                    System.out.print(j);
-                }
-                System.out.println();
+            }
+            if (counter == 2) {
+                System.out.print(i + " ");
             }
         }
+    }
+}
 
-        // Continuous numbers in a triangle
-        {
-            System.out.println("\n=== Number pattern: continuous numbers ===");
-            int count = 1;
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(count + " ");
-                    count++;
-                }
-                System.out.println();
+class PyramidPattern1 {
+    public static void main(String[] args) {
+        int n = 4;
+        for (int i = 0; i < n; i++) {
+            System.out.println("\n");
+            for (int j = 0; j <= i; j++) {
+                System.out.print(" * ");
             }
         }
+    }
+}
 
-        // Number triangle: 1, 1 2, 1 2 3, ...
-        {
-            System.out.println("\n=== Number pattern: 1, 1 2, 1 2 3 ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(j + " ");
-                }
-                System.out.println();
+class PyramidPattern2 {
+    public static void main(String args[]) {
+        int i, j, k = 8;
+        for (i = 0; i < 5; i++) {
+            for (j = 0; j < k; j++) {
+                System.out.print(" ");
             }
-        }
-
-        // Number arrow
-        {
-            System.out.println("\n=== Number pattern: arrow ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(j + " ");
-                }
-                System.out.println();
-            }
-            for (int i = rows - 1; i >= 1; i--) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print(j + " ");
-                }
-                System.out.println();
-            }
-        }
-
-        // Number pyramid: 1, 212, 32123, ...
-        {
-            System.out.println("\n=== Number pattern: 1, 212, 32123 ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int s = 1; s <= rows - i; s++) {
-                    System.out.print(" ");
-                }
-                for (int k = i; k >= 1; k--) {
-                    System.out.print(k);
-                }
-                for (int l = 2; l <= i; l++) {
-                    System.out.print(l);
-                }
-                System.out.println();
-            }
-        }
-
-        // Inverted star triangle
-        {
-            System.out.println("\n=== Star pattern 4: inverted triangle ===");
-            for (int i = rows; i >= 1; i--) {
-                for (int j = 1; j <= i; j++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
-        }
-
-        // Stars with a gap, growing
-        {
-            System.out.println("\n=== Star pattern 5: growing with a gap ===");
-            for (int i = 0; i < rows; i++) {
-                for (int j = 0; j <= i; j++) {
-                    System.out.print("*");
-                }
-                for (int s = 1; s <= rows - i - 1; s++) {
-                    System.out.print(" ");
-                }
-                for (int k = 0; k <= i; k++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
-        }
-
-        // Diamond of stars
-        {
-            System.out.println("\n=== Star pattern 6: diamond ===");
-            for (int i = 1; i <= rows; i++) {
-                for (int s = 1; s <= rows - i; s++) {
-                    System.out.print(" ");
-                }
-                for (int k = 1; k <= 2 * i - 1; k++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
-            for (int i = rows - 1; i >= 1; i--) {
-                for (int s = 1; s <= rows - i; s++) {
-                    System.out.print(" ");
-                }
-                for (int k = 1; k <= 2 * i - 1; k++) {
-                    System.out.print("*");
-                }
-                System.out.println();
-            }
-        }
-
-        // ============================================================
-        //  ARRAY PROGRAMS (use the array entered at the start)
-        // ============================================================
-        System.out.print("\nThe given array is: ");
-        for (int i = 0; i < arrSize; i++) {
-            System.out.print(arr[i] + " ");
-        }
-        System.out.println();
-
-        // Largest number in the array
-        {
-            System.out.println("\n=== Largest number ===");
-            int max = arr[0];
-            for (int i = 1; i < arrSize; i++) {
-                if (arr[i] > max) {
-                    max = arr[i];
-                }
-            }
-            System.out.println("Largest number: " + max);
-        }
-
-        // Second largest number in the array
-        {
-            System.out.println("\n=== Second largest number ===");
-            int largest = arr[0];
-            int second = 0;
-            boolean hasSecond = false;
-            for (int i = 1; i < arrSize; i++) {
-                if (arr[i] > largest) {
-                    second = largest;
-                    hasSecond = true;
-                    largest = arr[i];
-                } else if (arr[i] < largest && (!hasSecond || arr[i] > second)) {
-                    second = arr[i];
-                    hasSecond = true;
-                }
-            }
-            if (hasSecond) {
-                System.out.println("Second largest number: " + second);
-            } else {
-                System.out.println("There is no second largest number (all values are the same).");
-            }
-        }
-
-        // Largest and smallest number
-        {
-            System.out.println("\n=== Largest and smallest number ===");
-            int min = arr[0];
-            int max = arr[0];
-            for (int i = 1; i < arrSize; i++) {
-                if (arr[i] > max) {
-                    max = arr[i];
-                }
-                if (arr[i] < min) {
-                    min = arr[i];
-                }
-            }
-            System.out.println("Largest number: " + max);
-            System.out.println("Smallest number: " + min);
-            System.out.println("Difference between largest and smallest: " + (max - min));
-        }
-
-        // Index of the largest number
-        {
-            System.out.println("\n=== Index of the largest number ===");
-            int max = arr[0];
-            int index = 0;
-            for (int i = 1; i < arrSize; i++) {
-                if (arr[i] > max) {
-                    max = arr[i];
-                    index = i;
-                }
-            }
-            System.out.println("Index position of the largest value: " + index);
-        }
-
-        // Index of the smallest number
-        {
-            System.out.println("\n=== Index of the smallest number ===");
-            int min = arr[0];
-            int index = 0;
-            for (int i = 1; i < arrSize; i++) {
-                if (arr[i] < min) {
-                    min = arr[i];
-                    index = i;
-                }
-            }
-            System.out.println("Index position of the smallest value: " + index);
-        }
-
-        // Remove duplicate elements (uses the sorted copy)
-        {
-            System.out.println("\n=== Remove duplicate elements ===");
-            int[] unique = new int[arrSize];
-            int uCount = 0;
-            for (int i = 0; i < arrSize; i++) {
-                if (i == 0 || sorted[i] != sorted[i - 1]) {
-                    unique[uCount] = sorted[i];
-                    uCount++;
-                }
-            }
-            System.out.print("Without duplicates: ");
-            for (int i = 0; i < uCount; i++) {
-                System.out.print(unique[i] + " ");
+            k = k - 2;
+            for (j = 0; j <= i; j++) {
+                System.out.print("* ");
             }
             System.out.println();
         }
+    }
+}
 
-        // Odd and even numbers (uses the sorted copy)
-        {
-            System.out.println("\n=== Odd and even numbers ===");
-            System.out.print("Sorted numbers:");
-            for (int i = 0; i < arrSize; i++) {
-                System.out.print(" " + sorted[i]);
+class DifferentPatternPrograms1 {
+    public static void main(String args[]) {
+        int n, i, j, k, l, m, p, q, r, s;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the n values");
+        n = sc.nextInt();
+        p = n;
+        q = n;
+        for (i = n; i >= 1; i--) {
+            for (j = 1; j <= i; j++) {
+                System.out.print("*");
             }
-            System.out.print("\nOdd numbers:");
-            for (int i = 0; i < arrSize; i++) {
-                if (sorted[i] % 2 != 0) {
-                    System.out.print(" " + sorted[i]);
-                }
+            for (k = p * 2; k < n * 2 - 1; k++) {
+                System.out.print(" ");
             }
-            System.out.print("\nEven numbers:");
-            for (int i = 0; i < arrSize; i++) {
-                if (sorted[i] % 2 == 0) {
-                    System.out.print(" " + sorted[i]);
+            for (l = i; l != 0; l--) {
+                if (l == n) {
+                    continue;
                 }
+                System.out.print("*");
+            }
+            p--;
+            System.out.println();
+        }
+        for (i = 1; i <= n; i++) {
+            for (j = 1; j <= i; j++) {
+                System.out.print("*");
+            }
+            for (k = q * 2 - 2; k > 1; k--) {
+                System.out.print(" ");
+            }
+            for (m = i; m != 0; m--) {
+                if (m == n) {
+                    continue;
+                }
+                System.out.print("*");
+            }
+            System.out.println();
+            q--;
+        }
+    }
+}
+
+class FloydsTriangle {
+    public static void main(String args[]) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("Enter the number of rows\n");
+
+        int rows = scan.nextInt();
+        System.out.println("Floyd's Triangle Generated\n");
+        int count = 1;
+        for (int i = 1; i <= rows; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print(count + " ");
+
+                count++;
+            }
+
+            System.out.println();
+        }
+    }
+}
+
+class PatternNumberSequence {
+    public static void main(String[] args) {
+        int a = 3;
+        int b = 4;
+        int n = 8;
+        for (int i = 1; i <= n; i++) {
+            int c = a + b;
+            System.out.print(a + " " + b + " " + c);
+            System.out.println(" ");
+            a = c;
+            b = b + 1;
+        }
+    }
+}
+
+class PatternNuberPyramidPrevRev {
+    public static void main(String args[]) {
+        int s = 1;
+        int n;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the N values");
+        n = sc.nextInt();
+        for (int i = 1; i <= n; i++) {
+            while (s <= i) {
+                System.out.print(s);
+                s++;
+            }
+            s--;
+            while (s > 1) {
+                System.out.print(--s);
             }
             System.out.println();
         }
+    }
+}
 
-        // Linear search
-        {
-            System.out.println("\n=== Linear search ===");
-            boolean found = false;
-            for (int i = 0; i < arrSize; i++) {
-                if (arr[i] == searchVal) {
-                    System.out.println(searchVal + " is present at location " + (i + 1));
-                    found = true;
-                    break;
-                }
+class PatternNumberPyramidUptoN {
+    public static void main(String args[]) {
+        int i, j, n = 1;
+        for (i = 0; i < 5; i++) {
+            for (j = 0; j <= i; j++) {
+                System.out.print(n + " ");
+                n++;
             }
-            if (!found) {
-                System.out.println(searchVal + " does not exist in the array.");
+            System.out.println();
+        }
+    }
+}
+
+class PatternNumberPyramid {
+    public static void main(String args[]) {
+        int i, j, n;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the Row value n");
+        n = sc.nextInt();
+        for (i = 1; i <= n; i++) {
+            for (j = 1; j <= i; j++)
+                System.out.print(" " + j);
+            System.out.print("\n");
+        }
+    }
+}
+
+class PatternNumberPyramidArrow {
+    public static void main(String args[]) {
+        int i, j, n;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the values ");
+        n = sc.nextInt();
+        for (i = 1; i <= n; i++) {
+            for (j = 1; j <= i; j++)
+                System.out.print(" " + j);
+            System.out.print("\n");
+        }
+        for (i = n - 1; i >= 1; i--) {
+            for (j = 1; j <= i; j++)
+                System.out.print(" " + j);
+            System.out.print("\n");
+        }
+    }
+}
+
+class PatternNumberPyramidRev {
+    public static void main(String args[]) {
+        int i, j, k, n, a;
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter the n values");
+        n = sc.nextInt();
+        a = n;
+        for (i = 1; i <= n; i++) {
+            for (j = a; j > 1; j--) {
+                System.out.print(" ");
+            }
+            for (k = i; k != 0; k--) {
+                System.out.print(k);
+            }
+            a--;
+            for (int l = 2; l <= i; l++) {
+                System.out.print(l);
+            }
+            System.out.println();
+        }
+    }
+}
+
+class Star1 {
+    public static void main(String args[]) {
+        int i, j, t;
+        System.out.println("How many row you want ");
+        Scanner sc = new Scanner(System.in);
+        t = sc.nextInt();
+        for (j = 0; j < t; j++) {
+            for (i = t - 1; i >= j; i--) {
+                System.out.print("*");
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class Star3 {
+    public static void main(String[] x) {
+        int i, j, k, n = 3;
+        for (i = 0; i < n; i++) {
+            for (j = 0; j <= i; j++) {
+                System.out.print("*");
+            }
+            for (j = (n - i); j >= 2; j--) {
+                System.out.print(" ");
+            }
+            for (k = i; k >= 0; k--) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+}
+
+class Star10 {
+    public static void main(String args[]) {
+        int i, j, k;
+        for (i = 1; i <= 5; i++) {
+            for (j = i; j < 5; j++) {
+                System.out.print(" ");
+            }
+            for (k = 1; k < (i * 2); k++) {
+                System.out.print("*");
+            }
+            System.out.println("");
+        }
+        for (i = 4; i >= 1; i--) {
+            for (j = 5; j > i; j--) {
+                System.out.print(" ");
+            }
+            for (k = 1; k < (i * 2); k++) {
+                System.out.print("*");
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class LargestNumber {
+    public static void main(String args[]) {
+        int[] a = new int[] { 20, 30, 50, 4, 71, 100 };
+        int max = a[0];
+        for (int i = 1; i < a.length; i++) {
+            if (a[i] > max) {
+                max = a[i];
             }
         }
 
-        // Binary search (on the sorted copy)
-        {
-            System.out.println("\n=== Binary search (sorted array) ===");
-            int first = 0;
-            int last = arrSize - 1;
-            boolean found = false;
-            while (first <= last) {
-                int middle = (first + last) / 2;
-                if (sorted[middle] == searchVal) {
-                    System.out.println(searchVal + " found at location " + (middle + 1) + " of the sorted array.");
-                    found = true;
-                    break;
-                } else if (sorted[middle] < searchVal) {
-                    first = middle + 1;
-                } else {
-                    last = middle - 1;
-                }
-            }
-            if (!found) {
-                System.out.println(searchVal + " is not found.");
-            }
+        System.out.println("The Given Array Element is:");
+        for (int i = 0; i < a.length; i++) {
+            System.out.println(a[i]);
         }
 
-        // ============================================================
-        //  MATRIX PROGRAMS
-        // ============================================================
+        System.out.println("From The Array Element Largest Number is:" + max);
+    }
+}
 
-        // Add two matrices
-        {
-            System.out.println("\n=== Matrix addition ===");
-            int[][] a = { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 } };
-            int[][] b = { { 10, 11, 12 }, { 13, 14, 15 }, { 16, 17, 18 } };
-            int[][] c = new int[3][3];
+class SecondLargest {
+    public static void main(String[] args) {
+        int arr[] = { 14, 46, 47, 86, 92, 52, 48, 36, 66, 85 };
+        int largest = arr[0];
+        int secondLargest = arr[0];
+        System.out.println("The given array is:");
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print(arr[i] + "\t");
+        }
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] > largest) {
+                secondLargest = largest;
+                largest = arr[i];
+            } else if (arr[i] > secondLargest) {
+                secondLargest = arr[i];
+            }
+        }
+        System.out.println("\nSecond largest number is:" + secondLargest);
+    }
+}
 
-            if (a.length == b.length && a[0].length == b[0].length) {
-                for (int i = 0; i < a.length; i++) {
-                    for (int j = 0; j < a[i].length; j++) {
-                        c[i][j] = a[i][j] + b[i][j];
-                    }
-                }
+class LargestSmallest {
+    public static void main(String[] args) {
+        int a[] = new int[] { 23, 34, 13, 64, 72, 90, 10, 15, 9, 27 };
+        int min = a[0];
+        int max = a[0];
+        for (int i = 1; i < a.length; i++) {
+            if (a[i] > max) {
+                max = a[i];
+            }
+            if (a[i] < min) {
+                min = a[i];
+            }
+        }
+        System.out.println("Largest Number in a given array is : " + max);
+        System.out.println("Smallest Number in a given array is : " + min);
+    }
+}
 
-                System.out.println("Matrix A:");
-                for (int i = 0; i < a.length; i++) {
-                    for (int j = 0; j < a[i].length; j++) {
-                        System.out.print(a[i][j] + " ");
-                    }
-                    System.out.println();
-                }
-                System.out.println("Matrix B:");
-                for (int i = 0; i < b.length; i++) {
-                    for (int j = 0; j < b[i].length; j++) {
-                        System.out.print(b[i][j] + " ");
-                    }
-                    System.out.println();
-                }
-                System.out.println("A + B:");
-                for (int i = 0; i < c.length; i++) {
-                    for (int j = 0; j < c[i].length; j++) {
-                        System.out.print(c[i][j] + " ");
-                    }
-                    System.out.println();
-                }
+class LargestAndSecondLargest {
+    public static void main(String[] args) {
+        int nums[] = { 5, 34, 78, 2, 45, 1, 99, 23 };
+        int maxOne = 0;
+        int maxTwo = 0;
+        for (int i = 0; i < nums.length; i++) {
+            if (maxOne < nums[i]) {
+                maxTwo = maxOne;
+                maxOne = nums[i];
+            } else if (maxTwo < nums[i]) {
+                maxTwo = nums[i];
+            }
+        }
+        System.out.println("Largest Number: " + maxOne);
+        System.out.println("Second Largest Number: " + maxTwo);
+    }
+}
+
+class LargestNumberIndex {
+    public static void main(String[] args) {
+        int a[] = new int[] { 12, 44, 23, 56, 23, 78, 13 };
+        int max = a[0];
+        int index = 0;
+        for (int i = 0; i < a.length; i++) {
+            if (max < a[i]) {
+                max = a[i];
+                index = i;
+            }
+        }
+        System.out.println("Index position of Maximum value in an array is : " + index);
+    }
+}
+
+class SmallestNumberIndex {
+    public static void main(String[] args) {
+        int a[] = new int[] { 12, 44, 23, 56, 9, 23, 78, 13 };
+        int min = a[0];
+        int index = 0;
+        for (int i = 0; i < a.length; i++) {
+            if (min > a[i]) {
+                min = a[i];
+                index = i;
+            }
+        }
+        System.out.println("Index position of Smallest value in a given array is : " + index);
+    }
+}
+
+class RemoveDuplicateElements {
+    public static int[] removeDuplicates(int[] input) {
+        int j = 0;
+        int i = 1;
+        if (input.length < 2) {
+            return input;
+        }
+        while (i < input.length) {
+            if (input[i] == input[j]) {
+                i++;
             } else {
-                System.out.println("Matrix A and B are not the same size");
+                input[++j] = input[i++];
             }
         }
+        int[] output = new int[j + 1];
+        for (int k = 0; k < output.length; k++) {
+            output[k] = input[k];
+        }
+        return output;
+    }
 
-        // Null matrix check
-        {
-            System.out.println("\n=== Null matrix check ===");
-            int[][] a = { { 0, 0, 0 }, { 0, 0, 1 }, { 0, 0, 0 } };
-            boolean isNull = true;
-            outer:
+    public static void main(String a[]) {
+        int[] input1 = { 2, 3, 6, 6, 8, 9, 10, 10, 10, 12, 12 };
+        int[] output = removeDuplicates(input1);
+        System.out.print("Input Elements: \n");
+        for (int i : input1) {
+            System.out.print(i + " ");
+        }
+        System.out.print("\nOutput Elements: \n");
+        for (int i : output) {
+            System.out.print(i + " ");
+        }
+    }
+}
+
+class OddEvenArray {
+    public static void main(String args[]) {
+        int s, i;
+        int[] a = { 33, 2, 4, 71, 88, 92, 9, 1 };
+        for (i = 0; i < a.length; i++) {
+            for (int j = i + 1; j < a.length; j++) {
+                if (a[i] > a[j]) {
+                    s = a[i];
+                    a[i] = a[j];
+                    a[j] = s;
+                }
+            }
+        }
+        System.out.print("Input numbers :");
+        for (i = 0; i < a.length; i++) {
+            System.out.print(" " + a[i]);
+        }
+        System.out.print("\nOdd numbers :");
+        for (i = 0; i <= a.length - 1; i++) {
+            if (a[i] % 2 != 0) {
+                System.out.print(" " + a[i]);
+            }
+        }
+        System.out.print("\nEven numbers :");
+        for (i = 0; i < a.length; i++) {
+            if (a[i] % 2 == 0) {
+                System.out.print(" " + a[i]);
+            }
+        }
+    }
+}
+
+class MatrixAddition {
+    public static void main(String args[]) {
+        int[][] a = new int[][] { { 1, 2, 3 }, { 4, 5, 6 }, { 7, 8, 9 } };
+        int[][] b = new int[][] { { 10, 11, 12 }, { 13, 14, 15 }, { 16, 17, 18 } };
+        int[][] c = new int[3][3];
+        if (a.length == b.length && a[0].length == b[0].length) {
             for (int i = 0; i < a.length; i++) {
                 for (int j = 0; j < a[i].length; j++) {
-                    if (a[i][j] != 0) {
-                        isNull = false;
-                        break outer;
+                    c[i][j] = a[i][j] + b[i][j];
+                }
+            }
+        } else {
+            System.out.println("'A' and 'B' Matrix are not SAME");
+            return;
+        }
+        System.out.println("The Matrix 'A' Value:");
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                System.out.print(a[i][j] + " ");
+            }
+            System.out.println();
+        }
+
+        System.out.println("The Matrix 'B' Value:");
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                System.out.print(b[i][j] + " ");
+            }
+            System.out.println();
+        }
+        System.out.println("The Addition Matrix of 'A' and 'B' Value:");
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                System.out.print(c[i][j] + " ");
+            }
+            System.out.println();
+        }
+    }
+}
+
+class NullMatrix {
+    public static void main(String args[]) {
+        int[][] a = new int[][] { { 0, 0, 0 }, { 0, 0, 1 }, { 0, 0, 0 } };
+        boolean setValue = true;
+        abc: for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                if (a[i][j] != 0) {
+                    setValue = false;
+                    break abc;
+                }
+            }
+        }
+
+        System.out.println("The Given Matrix Value:");
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                System.out.print(a[i][j] + " ");
+            }
+            System.out.println();
+        }
+        if (setValue == true) {
+            System.out.println("The Given Matrix is a Null Matrix");
+        } else {
+            System.out.println("The Given Matrix is not a Null Matrix");
+        }
+    }
+}
+
+class DiagonalMatrix {
+    public static void main(String args[]) {
+        int[][] a = new int[][] { { 1, 0, 1 }, { 0, 3, 0 }, { 0, 0, 3 } };
+        boolean setValue = true;
+        abc: for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                if (i == j) {
+                    if (a[i][j] == 0) {
+                        setValue = false;
+                        break abc;
                     }
+                } else if (a[i][j] != 0) {
+                    setValue = false;
+                    break abc;
                 }
             }
-            System.out.println("The given matrix:");
-            for (int i = 0; i < a.length; i++) {
-                for (int j = 0; j < a[i].length; j++) {
-                    System.out.print(a[i][j] + " ");
-                }
-                System.out.println();
+        }
+
+        System.out.println("The Given Matrix Value:");
+        for (int i = 0; i < a.length; i++) {
+            for (int j = 0; j < a[i].length; j++) {
+                System.out.print(a[i][j] + " ");
             }
-            if (isNull) {
-                System.out.println("The given matrix is a null matrix");
+            System.out.println();
+        }
+
+        if (setValue == true) {
+            System.out.println("The Given Matrix is a Diagonal Matrix");
+        } else {
+            System.out.println("The Given Matrix is not a Diagonal Matrix");
+        }
+    }
+}
+
+class LinearSearch {
+    public static void main(String args[]) {
+        int i, num, searchval, array[];
+        Scanner in = new Scanner(System.in);
+        System.out.println("Enter number of elements");
+        num = in.nextInt();
+        array = new int[num];
+        System.out.println("Enter " + num + " integers");
+        for (i = 0; i < num; i++)
+            array[i] = in.nextInt();
+        System.out.println("Enter the search value:");
+        searchval = in.nextInt();
+        for (i = 0; i < num; i++) {
+            if (array[i] == searchval) {
+                System.out.println(searchval + " is present at location " + (i + 1));
+                break;
+            }
+        }
+        if (i == num)
+            System.out.println(searchval + " is not exist in array.");
+    }
+}
+
+class BinarySearch {
+    public static void main(String args[]) {
+        int counter, num, item, array[], first, last, middle;
+        Scanner input = new Scanner(System.in);
+        System.out.println("Enter number of elements:");
+        num = input.nextInt();
+        array = new int[num];
+        System.out.println("Enter " + num + " integers");
+        for (counter = 0; counter < num; counter++)
+            array[counter] = input.nextInt();
+        System.out.println("Enter the search value:");
+        item = input.nextInt();
+        first = 0;
+        last = num - 1;
+        middle = (first + last) / 2;
+        while (first <= last) {
+            if (array[middle] < item)
+                first = middle + 1;
+            else if (array[middle] == item) {
+                System.out.println(item + " found at location " + (middle + 1) + ".");
+                break;
             } else {
-                System.out.println("The given matrix is not a null matrix");
+                last = middle - 1;
+            }
+            middle = (first + last) / 2;
+        }
+        if (first > last)
+            System.out.println(item + " is not found.\n");
+    }
+}
+
+class FindHCFAndLCM {
+    public static void main(String args[]) {
+        int a, b, x, y, t, hcf, lcm;
+        x = 6;
+        y = 10;
+        a = x;
+        b = y;
+        while (b != 0) {
+            t = b;
+            b = a % b;
+            a = t;
+        }
+        hcf = a;
+        lcm = (x * y) / hcf;
+        System.out.print("HCF and LCM of : " + x + " and " + y + " is :\n");
+        System.out.print("HCF = " + hcf);
+        System.out.print("\nLCM = " + lcm);
+    }
+}
+
+class Cube {
+    public static void main(String arg[]) {
+        int side = 5;
+        float volume = side * side * side;
+        System.out.println("Volume of Cube :" + volume);
+    }
+}
+
+class ReverseNum {
+    public static void main(String[] args) {
+        int rev = 0;
+        int num = 1234;
+        int no = num;
+        while (num > 0) {
+            int rem = num % 10;
+            rev = rem + (rev * 10);
+            num = num / 10;
+        }
+        System.out.println("Number = " + no);
+        System.out.println("Reverse = " + rev);
+    }
+}
+
+class IntegertoRoman {
+    private static int[] bases = { 1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1 };
+    private static String[] symbols = { "M", "CM", "D", "CD", "C", "XC", "L", "XL", "X", "IX", "V", "IV", "I" };
+
+    public String intToRoman(int num) {
+        String result = "";
+        for (int i = 0; i < bases.length; i++) {
+            while (num >= bases[i]) {
+                result += symbols[i];
+                num -= bases[i];
             }
         }
+        return result;
+    }
 
-        // Diagonal matrix check
-        {
-            System.out.println("\n=== Diagonal matrix check ===");
-            int[][] a = { { 1, 0, 1 }, { 0, 3, 0 }, { 0, 0, 3 } };
-            boolean isDiagonal = true;
-            outer:
-            for (int i = 0; i < a.length; i++) {
-                for (int j = 0; j < a[i].length; j++) {
-                    if (i == j) {
-                        if (a[i][j] == 0) {
-                            isDiagonal = false;
-                            break outer;
-                        }
-                    } else if (a[i][j] != 0) {
-                        isDiagonal = false;
-                        break outer;
+    public static void main(String arg[]) {
+        System.out.println("Enter the number : ");
+        Scanner sc = new Scanner(System.in);
+        int no = sc.nextInt();
+        IntegertoRoman in = new IntegertoRoman();
+        int value = no;
+        String sd = in.intToRoman(value);
+        System.out.println(value + " ---> " + sd);
+    }
+}
+
+class WordCount {
+    public static void main(String args[]) {
+        String s = "welcome to candid java tutorial";
+        int count = 1;
+        for (int i = 0; i < s.length() - 1; i++) {
+            if ((s.charAt(i) == ' ') && (s.charAt(i + 1) != ' ')) {
+                count++;
+            }
+        }
+        System.out.println("Number of words in a string = " + count);
+    }
+}
+
+class CountWords {
+    public static void main(String[] args) {
+        String input = "Welcome to Java Session Session Session";
+        String[] words = input.split(" ");
+        int wrc = 1;
+        for (int i = 0; i < words.length; i++) {
+            for (int j = i + 1; j < words.length; j++) {
+                if (words[i].equals(words[j])) {
+                    wrc = wrc + 1;
+                    words[j] = "0";
+                }
+            }
+            if (!words[i].equals("0"))
+                System.out.println(words[i] + "--" + wrc);
+            wrc = 1;
+        }
+    }
+}
+
+class RemoveDuplicate {
+    public static void main(String[] args) {
+        String input = "Welcome to Java Session Java Session Session Java";
+        String[] words = input.split(" ");
+        for (int i = 0; i < words.length; i++) {
+            if (words[i] != null) {
+                for (int j = i + 1; j < words.length; j++) {
+                    if (words[i].equals(words[j])) {
+                        words[j] = null;
                     }
                 }
             }
-            System.out.println("The given matrix:");
-            for (int i = 0; i < a.length; i++) {
-                for (int j = 0; j < a[i].length; j++) {
-                    System.out.print(a[i][j] + " ");
+        }
+        for (int k = 0; k < words.length; k++) {
+            if (words[k] != null) {
+                System.out.println(words[k]);
+            }
+        }
+    }
+}
+
+class FindTtalCountWords {
+    public static void main(String args[]) {
+        countWords("apple banna apple fruit fruit apple hello hi hi hello hi");
+    }
+
+    static void countWords(String st) {
+        String[] words = st.split("\\s");
+        int[] fr = new int[words.length];
+        for (int i = 0; i < fr.length; i++)
+            fr[i] = 0;
+        for (int i = 0; i < words.length; i++) {
+            for (int j = 0; j < words.length; j++) {
+                if (words[i].equals(words[j])) {
+                    fr[i]++;
                 }
-                System.out.println();
-            }
-            if (isDiagonal) {
-                System.out.println("The given matrix is a diagonal matrix");
-            } else {
-                System.out.println("The given matrix is not a diagonal matrix");
             }
         }
 
-        // ============================================================
-        //  STRING PROGRAMS
-        // ============================================================
-
-        // Count the number of words
-        {
-            System.out.println("\n=== Count the words in a string ===");
-            String s = "welcome to candid java tutorial";
-            int count = s.trim().split("\\s+").length;
-            System.out.println("Number of words in the string = " + count);
-        }
-
-        // Count each word, total words, and remove duplicate words
-        {
-            System.out.println("\n=== Count each word and remove duplicate words ===");
-            String input = "Welcome to Java Session Java Session Session Java";
-            String[] words = input.split(" ");
-            System.out.println("Total words: " + words.length);
-            System.out.println("Words and their count:");
-            for (int i = 0; i < words.length; i++) {
-                if (words[i] != null) {
-                    int wordCount = 1;
-                    for (int j = i + 1; j < words.length; j++) {
-                        if (words[i].equals(words[j])) {
-                            wordCount++;
-                            words[j] = null;   // mark the duplicate
-                        }
+        for (int i = 0; i < words.length; i++) {
+            for (int j = 0; j < words.length; j++) {
+                if (words[i].equals(words[j])) {
+                    if (i != j) {
+                        words[i] = "";
                     }
-                    System.out.println(words[i] + " -- " + wordCount);
-                }
-            }
-            System.out.print("After removing duplicates: ");
-            for (int i = 0; i < words.length; i++) {
-                if (words[i] != null) {
-                    System.out.print(words[i] + " ");
-                }
-            }
-            System.out.println();
-        }
-
-        // Reverse a string and check if it is a palindrome
-        {
-            System.out.println("\n=== Palindrome string check ===");
-            String inpStr = "AMMA";
-            char[] inpArray = inpStr.toCharArray();
-            char[] revArray = new char[inpArray.length];
-            int j = 0;
-            for (int i = inpArray.length - 1; i >= 0; i--) {
-                revArray[j] = inpArray[i];
-                j++;
-            }
-            String revStr = String.valueOf(revArray);
-            System.out.println("Original: " + inpStr + "  Reversed: " + revStr);
-            if (inpStr.equals(revStr)) {
-                System.out.println("The given string is a palindrome");
-            } else {
-                System.out.println("The given string is not a palindrome");
-            }
-        }
-
-        // Delete vowels and replace vowels with a star
-        {
-            System.out.println("\n=== Delete vowels / replace vowels with * ===");
-            String str = "Welcome to Candid Java Programming";
-            System.out.println("Input string: " + str);
-            System.out.println("Without vowels: " + str.replaceAll("[AaEeIiOoUu]", ""));
-            System.out.println("Vowels replaced: " + str.replaceAll("[AaEeIiOoUu]", "*"));
-        }
-
-        // Capitalize the first letter of each word
-        {
-            System.out.println("\n=== Capitalize each word ===");
-            String str = "welcome to candid java program";
-            String[] words = str.split(" ");
-            String result = "";
-            for (int i = 0; i < words.length; i++) {
-                if (words[i].length() > 0) {
-                    result = result + Character.toUpperCase(words[i].charAt(0)) + words[i].substring(1);
-                }
-                if (i < words.length - 1) {
-                    result = result + " ";
-                }
-            }
-            System.out.println(result);
-        }
-
-        // Split a comma-separated string
-        {
-            System.out.println("\n=== Split a comma-separated string ===");
-            String input = "Welcome,to,Java,Session";
-            String[] words = input.split(",");
-            for (int i = 0; i < words.length; i++) {
-                System.out.println(words[i]);
-            }
-        }
-
-        // ASCII value to character
-        {
-            System.out.println("\n=== ASCII value to character ===");
-            for (int i = 65; i <= 90; i++) {
-                char c = (char) i;
-                System.out.print(i + " = " + c + "   ");
-                if ((i - 64) % 7 == 0) {
-                    System.out.println();
-                }
-            }
-            System.out.println();
-        }
-
-        // Position of each character in a string
-        {
-            System.out.println("\n=== Character positions ===");
-            String s = "CANDIDJAVA";
-            char[] a = s.toCharArray();
-            int position = 1;
-            for (char output : a) {
-                System.out.print(output + " " + position + "  ");
-                position++;
-            }
-            System.out.println();
-        }
-
-        // Reverse a line word by word
-        {
-            System.out.println("\n=== Reverse the words of a line ===");
-            String input = "Welcome to Java Session";
-            String[] words = input.split(" ");
-            System.out.println("Original: " + input);
-            System.out.print("Reversed: ");
-            for (int i = words.length - 1; i >= 0; i--) {
-                System.out.print(words[i] + " ");
-            }
-            System.out.println();
-        }
-
-        // Count the occurrences of each character
-        {
-            System.out.println("\n=== Occurrences of each character ===");
-            String str = "geeksforgeeks";
-            for (int i = 0; i < str.length(); i++) {
-                char ch = str.charAt(i);
-                if (str.indexOf(ch) == i) {          // first time we see this character
-                    int count = 0;
-                    for (int j = 0; j < str.length(); j++) {
-                        if (str.charAt(j) == ch) {
-                            count++;
-                        }
-                    }
-                    System.out.println("Number of occurrences of " + ch + " is: " + count);
                 }
             }
         }
+
+        int total = 0;
+        System.out.println("Words and words count:");
+        for (int i = 0; i < words.length; i++) {
+            if (!words[i].equals("")) {
+                System.out.println(words[i] + "=" + fr[i]);
+
+                total += fr[i];
+            }
+        }
+        System.out.println("Total words counted: " + total);
+    }
+}
+
+class PalindromeChecking {
+    public static void main(String[] args) {
+        String inpstr = "AMMA";
+        char[] inpArray = inpstr.toCharArray();
+        char[] revArray = new char[inpArray.length];
+        int j = 0;
+        for (int i = inpArray.length - 1; i >= 0; i--) {
+            revArray[j] = inpArray[i];
+            j++;
+        }
+        String revstr = String.valueOf(revArray);
+        if (inpstr.equals(revstr)) {
+            System.out.println("The given string is a Palindrome");
+        } else {
+            System.out.println("The given string is not a Palindrome");
+        }
+    }
+}
+
+class RemoveAllVovels {
+    public static void main(String[] args) {
+        String string = "Welcome to Candid Java Programming";
+        System.out.println("Input String : " + string);
+        string = string.replaceAll("[AaEeIiOoUu]", "");
+        System.out.println(string);
+    }
+}
+
+class StringCapital {
+    public static void main(String[] args) {
+        String str = "welcome to candid java program";
+        StringBuilder result = new StringBuilder(str.length());
+        String words[] = str.split("\\ ");
+        for (int i = 0; i < words.length; i++) {
+            result.append(Character.toUpperCase(words[i].charAt(0))).append(words[i].substring(1)).append(" ");
+        }
+
+        System.out.println(result);
+    }
+}
+
+class CommaSeparated {
+    public static void main(String[] args) {
+        String input = "Welcome,to,Java Session Session Session";
+        String[] words = input.split(",");
+        for (int k = 0; k < words.length; k++) {
+            System.out.println(words[k]);
+        }
+    }
+}
+
+class AsciiToCharacter {
+    public static void main(String[] args) {
+        char c;
+        for (int i = 65; i <= 90; i++) {
+            c = (char) i;
+            System.out.println(i + " = " + c);
+        }
+    }
+}
+
+class VowelswithStar {
+    public static void main(String[] args) {
+        String string = "Welcome to Candid Java Programming";
+        System.out.println("Input String : " + string);
+        string = string.replaceAll("[AaEeIiOoUu]", "*");
+        System.out.println(string);
+    }
+}
+
+class LetterPositionCount {
+    public static void main(String args[]) {
+        String s = "CANDIDJAVA";
+        char[] a = s.toCharArray();
+        int i = 1;
+        for (char output : a) {
+            System.out.print(output + " " + i + " ");
+            i++;
+        }
+    }
+}
+
+class ReverseWord {
+    public static void main(String[] args) {
+        String input = "Welcome to Java Session";
+        String[] words = input.split(" ");
+        String[] revwords = new String[words.length];
+        int j = 0;
+        for (int i = words.length - 1; i >= 0; i--) {
+            revwords[j] = words[i];
+            System.out.print(revwords[j] + " ");
+            j++;
+        }
+    }
+}
+
+class StringReverse {
+    public static void main(String args[]) {
+        String string = "Welcome to Java Programming and Dotnet Programming";
+        String[] wordsCount = string.split(" ");
+
+        System.out.println("The Given String is:\n" + string + "\n");
+        System.out.println("After Reverse String is:");
+
+        for (int i = wordsCount.length; i > 0; i--) {
+            System.out.print(wordsCount[i - 1] + " ");
+        }
+    }
+}
+
+class MinMaxInArray {
+    int getMax(int[] inputArray) {
+        int maxValue = inputArray[0];
+        for (int i = 1; i < inputArray.length; i++) {
+            if (inputArray[i] > maxValue) {
+                maxValue = inputArray[i];
+            }
+        }
+        return maxValue;
+    }
+
+    int getMin(int[] inputArray) {
+        int minValue = inputArray[0];
+        for (int i = 1; i < inputArray.length; i++) {
+            if (inputArray[i] < minValue) {
+                minValue = inputArray[i];
+            }
+        }
+        return minValue;
+    }
+}
+
+class ExArrayDifference {
+    public static void main(String[] args) {
+        int n;
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter number of elements you wants to enter :");
+        n = sc.nextInt();
+        int arr[] = new int[n];
+        for (int i = 0; i < arr.length; i++) {
+            System.out.print("Enter [" + (i + 1) + "] element :");
+            arr[i] = sc.nextInt();
+        }
+        MinMaxInArray mm = new MinMaxInArray();
+        System.out.println("Maximum value is :" + mm.getMax(arr));
+        System.out.println("Minimum value is :" + mm.getMin(arr));
+        int Difference = mm.getMax(arr) - mm.getMin(arr);
+        System.out.print("Difference between Minnimum and Maximum in array is : " + Difference);
+    }
+}
+
+class NoOfOccurenceOfCharacters {
+    static final int MAX_CHAR = 256;
+
+    static void getOccuringChar(String str) {
+        int count[] = new int[MAX_CHAR];
+        int len = str.length();
+        for (int i = 0; i < len; i++)
+            count[str.charAt(i)]++;
+        char ch[] = new char[str.length()];
+        for (int i = 0; i < len; i++) {
+            ch[i] = str.charAt(i);
+            int find = 0;
+            for (int j = 0; j <= i; j++) {
+                if (str.charAt(i) == ch[j])
+                    find++;
+            }
+            if (find == 1)
+                System.out.println("Number of Occurrence of " + str.charAt(i) + " is:" + count[str.charAt(i)]);
+        }
+    }
+
+    public static void main(String[] args) {
+        String str = "geeksforgeeks";
+        getOccuringChar(str);
     }
 }
