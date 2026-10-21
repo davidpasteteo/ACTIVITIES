@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class OOPR_MidtermLabActivity6 {
+public class OOPR_MidtermLabActivity5 {
 
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
