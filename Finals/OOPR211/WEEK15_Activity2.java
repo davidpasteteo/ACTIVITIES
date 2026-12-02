@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class ProgPracW16_All {
+public class Activity2 {
     static int readNumber(Scanner input, String message, int min, int max) {
         while (true) {
             System.out.print(message);
@@ -80,7 +80,7 @@ public class ProgPracW16_All {
         input.close();
     }
 }
-
+// Program 1
 class AnimalDemo {
     public static void main(String[] args) {
         try {
@@ -138,6 +138,7 @@ class Cat extends Animal {
     }
 }
 
+// Program 2
 class ShapeDemo {
     public static void main(String[] args) {
         try {
@@ -169,10 +170,8 @@ abstract class Shape {
         }
         this.name = name.trim();
     }
-
     public abstract double calculateArea();
 }
-
 class Rectangle extends Shape {
     private int length;
     private int width;
@@ -182,22 +181,18 @@ class Rectangle extends Shape {
         setLength(length);
         setWidth(width);
     }
-
     public int getLength() {
         return length;
     }
-
     public int getWidth() {
         return width;
     }
-
     public void setLength(int length) {
         if (length <= 0) {
             throw new IllegalArgumentException("Length must be greater than 0.");
         }
         this.length = length;
     }
-
     public void setWidth(int width) {
         if (width <= 0) {
             throw new IllegalArgumentException("Width must be greater than 0.");
@@ -246,6 +241,7 @@ class Circle extends Shape {
     }
 }
 
+// Program 3
 class EmployeeDemo {
     public static void main(String[] args) {
         try {
@@ -369,7 +365,7 @@ class HourlyEmployee extends Employee {
         return " (" + hoursWorked + " hours at PHP " + hourlyRate + " per hour)";
     }
 }
-
+// Program 4
 class DeliveryDemo {
     public static void main(String[] args) {
         try {
@@ -492,7 +488,7 @@ class ExpressDelivery extends Delivery {
         return " (PHP " + baseFee + " base fee plus PHP " + expressSurcharge + " surcharge)";
     }
 }
-
+// Program 5
 class StudentDemo {
     public static void main(String[] args) {
         try {
@@ -635,7 +631,7 @@ class LabStudent extends Student {
         return " (activity " + activityScore + ", practical " + practicalScore + ")";
     }
 }
-
+// Program 6
 abstract class RentalVehicle {
     private String plateNumber;
     private int rentalDays;
@@ -739,7 +735,7 @@ class RentalDemo {
         }
     }
 }
-
+// Program 7
 abstract class BankAccount {
     private String accountNumber;
     private double balance;
@@ -842,7 +838,7 @@ class BankDemo {
         }
     }
 }
-
+// Program 8
 abstract class LibraryItem {
     private String itemId;
     private String title;
@@ -968,7 +964,7 @@ class LibraryDemo {
         }
     }
 }
-
+// Program 9
 abstract class Product {
     private String name;
     private double unitPrice;
@@ -1112,7 +1108,7 @@ class CheckoutDemo {
         }
     }
 }
-
+// Program 10
 abstract class UtilityAccount {
     private String accountNumber;
     private String accountHolder;
