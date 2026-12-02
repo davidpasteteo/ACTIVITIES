@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ProgPracAll {
+public class Activity1 {
     static int readNumber(Scanner input, String message, int min, int max) {
         while (true) {
             System.out.print(message);
