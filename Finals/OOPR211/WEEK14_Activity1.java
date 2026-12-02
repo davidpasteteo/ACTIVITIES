@@ -79,7 +79,7 @@ public class Activity1 {
         input.close();
     }
 }
-
+// Program 1
 class ProgPrac1 {
 
     static void run(Scanner input) {
@@ -128,7 +128,7 @@ class ProgPrac1 {
         System.out.println();
     }
 }
-
+// Program 2
 class ProgPrac2 {
 
     static void run(Scanner input) {
@@ -162,7 +162,7 @@ class ProgPrac2 {
         System.out.println("Total suggested order: " + totalOrder);
     }
 }
-
+// Program 3
 class ProgPrac3 {
 
     static void run(Scanner input) {
@@ -214,7 +214,7 @@ class ProgPrac3 {
         System.out.println();
     }
 }
-
+// Program 4
 class ProgPrac4 {
 
     static void showSeats(int[][] seats) {
@@ -277,7 +277,7 @@ class ProgPrac4 {
         } while (choice != 0);
     }
 }
-
+// Program 5
 class ProgPrac5 {
 
     static void run(Scanner input) {
@@ -332,7 +332,7 @@ class ProgPrac5 {
         }
     }
 }
-
+// Program 6
 class ProgPrac6 {
     static String pesos(long centavos) {
         return String.format("%d.%02d", centavos / 100, centavos % 100);
@@ -440,7 +440,7 @@ class ProgPrac6 {
         }
     }
 }
-
+// Program 7
 class ProgPrac7 {
     static int getTotalStock(int[][] stock) {
         int total = 0;
@@ -535,7 +535,7 @@ class ProgPrac7 {
         }
     }
 }
-
+// Program 8
 class ProgPrac8 {
     static void run(Scanner input) {
 
@@ -605,7 +605,7 @@ class ProgPrac8 {
         System.out.println("Lowest average subject:" + lowestSubjects);
     }
 }
-
+// Program 9
 class ProgPrac9 {
     static void showSeats(int[][] seats) {
         for (int r = 0; r < seats.length; r++) {
@@ -700,7 +700,7 @@ class ProgPrac9 {
         }
     }
 }
-
+// Program 10
 class ProgPrac10 {
     static void run(Scanner input) {
 
